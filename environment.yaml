@@ -15,7 +15,11 @@ dependencies:
   - pytorch-cuda=12.1
   - sparsehash
   - pip
+  - setuptools
+  - wheel
   - pip:
+    - --no-cache-dir
+    - --no-build-isolation
     - scipy
     - projectaria-tools
     - einops
